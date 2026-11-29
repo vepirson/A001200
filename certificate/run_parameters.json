@@ -1,0 +1,53 @@
+{
+ "n": 13,
+ "split": 11,
+ "pieces": 232929,
+ "chunks": 2000,
+ "rule": "orig",
+ "engine_command": "linsp_engine 13 --split 11 --from A --to B --types (A, B = chunk c's range [c*232929//2000, (c+1)*232929//2000))",
+ "engine_source_sha256": "26c084a50564e91042eeb9da137fc72534043ad5b92fbd1cecb01bffc920af4c",
+ "engine_source_note": "the default run used the engine before its comments were cleaned and the --rule switch was merged in; src/linsp_engine.cpp prints byte-identical output (timings removed) for every tested case, see README",
+ "public_engine_source_sha256": "4d61d5675f011eb0cff08d435fd426d52094343d98e2ccf91f3420512c04d72b",
+ "binary_md5": "22f007e42fa6195f583fa9f1faa7e6dc",
+ "compiler": "g++ 13.3.0",
+ "flags": "-O2 -march=x86-64-v2 -std=c++17 -Wall",
+ "machine": "Intel Core i9-13900 (32 threads), 30 worker processes",
+ "wall_seconds": 856.5,
+ "thread_hours": 6.73,
+ "date": "2026-11-28",
+ "alt_rule_run": {
+  "rule": "alt",
+  "engine_source_sha256": "e01ffe7f5ab556ae86e453ba0070abf502b5aa4f412ee2da81611247170dac4c",
+  "binary_md5": "761aa28a1fc3de54b6c694e32db03cf2",
+  "compiler": "g++ 13.3.0",
+  "wall_seconds": 728.5,
+  "thread_hours": 5.75,
+  "note": "piece indices of the alt rule are a different numbering (different level-11 representatives); only the totals are comparable"
+ },
+ "public_package_run": {
+  "note": "a(13) recomputed with version 1.0 of this repository exactly as published (scripts/build.sh, scripts/run.py, scripts/render.py); every field of all 232929 pieces, all 2000 chunk records with their histograms and all 729 line-size type totals are identical to this certificate",
+  "rule": "orig",
+  "engine_source_sha256": "4d61d5675f011eb0cff08d435fd426d52094343d98e2ccf91f3420512c04d72b",
+  "binary_sha256": "a113623f062c88cd0fdbf4e0c1e9172dff8221ac18c6e4011480749c7b63bb18",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "Python 3.12.3",
+  "machine": "Intel Core i9-13900 (32 threads), 20 worker processes",
+  "wall_seconds": 1242.0,
+  "thread_hours": 6.62,
+  "render": "a(13) = 8764098353 (FINAL: all 9 checks passed)",
+  "date": "2026-11-29"
+ },
+ "v2_package_run": {
+  "note": "version 2 (engine for n <= 14) run exactly as published, from one copy: sha256sum -c, build, scripts/check_known_terms.py a(0..12) under both rules PASS, output byte-identical to version 1.0 for n = 0..12 under both rules, 10 random chunks of the alt-rule n = 13 run reproduced, then a(13) with scripts/run.py and scripts/render.py; every field of all 232929 pieces, all 2000 chunk records with their histograms and all 729 line-size type totals are identical to this certificate",
+  "rule": "orig",
+  "engine_source_sha256": "a9e0709058f5dbec826f0d8072abd357d44798bcdb1a1e8a387bf90d2591362d",
+  "binary_sha256": "4ffbc802b2e549ed2fb2bb3e254375659e51bf3895b24536712e76f24f885b0f",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "Python 3.12.3",
+  "machine": "Intel Core i9-13900 (32 threads), 30 worker processes",
+  "wall_seconds": 857.0,
+  "thread_hours": 6.74,
+  "render": "a(13) = 8764098353 (FINAL: all 9 checks passed)",
+  "date": "2026-11-29"
+ }
+}

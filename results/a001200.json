@@ -1,0 +1,62 @@
+{
+ "sequence": "A001200",
+ "definition": "number of linear spaces on n unlabeled points (lines of size >= 3, any two meeting in at most one point; the empty family and the single n-point line are counted)",
+ "a": [
+  1,
+  1,
+  1,
+  2,
+  3,
+  5,
+  10,
+  24,
+  69,
+  384,
+  5250,
+  232929,
+  28872973,
+  8764098353
+ ],
+ "provenance": {
+  "0..12": "published in OEIS A001200, reproduced by this engine",
+  "13": "this computation (two canonical-deletion rules, identical results)"
+ },
+ "n13": {
+  "count": 8764098353,
+  "connected": 8735220068,
+  "disconnected": 28878285,
+  "n3config": 2036,
+  "sts": 2,
+  "regular": 13849,
+  "line_size_types": 729,
+  "histogram_by_nontrivial_lines": [
+   1,
+   11,
+   45,
+   149,
+   572,
+   3004,
+   19926,
+   152254,
+   1165667,
+   7737458,
+   40636744,
+   161489791,
+   477279238,
+   1042848727,
+   1678951852,
+   1982300629,
+   1702329086,
+   1049419384,
+   455151192,
+   134908188,
+   26262599,
+   3198536,
+   233079,
+   9942,
+   267,
+   10,
+   2
+  ]
+ }
+}

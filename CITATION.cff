@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this computation or its data, please cite it as below."
+title: "A001200 a(13)"
+abstract: >-
+  Exhaustive isomorph-free generation of the linear spaces on n unlabeled points (OEIS A001200) by canonical
+  augmentation, with a(13) = 8764098353, a per-piece certificate of the n = 13 run, and the scripts to reproduce
+  and check it.
+authors:
+  - family-names: "Veselovac"
+    given-names: "Matej"
+version: "2.0.0"
+date-released: "2026-11-29"
+license: MIT
+keywords:
+  - "linear spaces"
+  - "simple matroids of rank 3"
+  - "isomorph-free generation"
+  - "OEIS A001200"
+references:
+  - type: article
+    authors:
+      - family-names: "McKay"
+        given-names: "Brendan D."
+    title: "Isomorph-free exhaustive generation"
+    journal: "Journal of Algorithms"
+    volume: 26
+    issue: 2
+    start: 306
+    end: 324
+    year: 1998
+    doi: "10.1006/jagm.1997.0898"
