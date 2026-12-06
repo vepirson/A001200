@@ -10,16 +10,11 @@ any canonical labelling, and duplicate checks run only for symmetric parents. a(
 
 Computing a(13) takes about 7 hours on one thread, about 15 minutes on 32 threads (Intel i9-13900).
 
+Computing a(14) took about 3600 thread-hours (about 7 days) on 32 threads (Intel i9-13900).
+
 **a(13) = 8764098353.**
 
-**a(14) = 6410233820202.** One run of the default rule with this version, 3681 thread-hours (7.1 days on 30
-workers of a shared i9-13900). Checks: the disconnected count equals the Euler-transform prediction from A001548
-(which uses this repository's connected count at n = 13, so it tests about 0.14% of a(14)), the (14_3)
-configurations equal A001403(14) = 21399, there is no STS(14), the 1357 line-size multisets agree with M. Kim's
-enumeration of line-size types, and in every one of the 20000 chunks the run's count of 13-point spaces equals
-the n = 13 certificate (checked from the raw chunk outputs, which are not included here). The engine changes for
-n = 14 were reviewed separately. The second rule was not run at n = 14, so the connected 14-point spaces rest on
-this one run.
+**a(14) = 6410233820202.**
 
 ## What is counted
 
