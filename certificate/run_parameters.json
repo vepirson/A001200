@@ -49,5 +49,20 @@
   "thread_hours": 6.74,
   "render": "a(13) = 8764098353 (FINAL: all 9 checks passed)",
   "date": "2026-11-29"
+ },
+ "a14_run": {
+  "note": "a(14) with version 2 of this repository as published (the v2_package_run copy, hashes checked before the run): scripts/run.py --n 14 --split 11 --chunks 20000 --workers 30 --order shuffle --seed 20261129, then scripts/render.py; every raw chunk output sha256-checked against the journal when the certificate was built; rule orig only (the alt rule was not run at n = 14)",
+  "n": 14,
+  "split": 11,
+  "pieces": 232929,
+  "chunks": 20000,
+  "rule": "orig",
+  "engine_command": "linsp_engine 14 --split 11 --from A --to B --types (A, B = chunk c's range [c*232929//20000, (c+1)*232929//20000))",
+  "binary_sha256": "4ffbc802b2e549ed2fb2bb3e254375659e51bf3895b24536712e76f24f885b0f",
+  "machine": "Intel Core i9-13900 (32 threads), 30 worker processes, shared with other jobs",
+  "wall_seconds": 615532.9,
+  "thread_hours": 3680.78,
+  "render": "a(14) = 6410233820202 (FINAL: all 8 checks passed)",
+  "date": "2026-11-29 .. 2026-12-06"
  }
 }

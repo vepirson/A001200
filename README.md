@@ -12,6 +12,15 @@ Computing a(13) takes about 7 hours on one thread, about 15 minutes on 32 thread
 
 **a(13) = 8764098353.**
 
+**a(14) = 6410233820202.** One run of the default rule with this version, 3681 thread-hours (7.1 days on 30
+workers of a shared i9-13900). Checks: the disconnected count equals the Euler-transform prediction from A001548
+(which uses this repository's connected count at n = 13, so it tests about 0.14% of a(14)), the (14_3)
+configurations equal A001403(14) = 21399, there is no STS(14), the 1357 line-size multisets agree with M. Kim's
+enumeration of line-size types, and in every one of the 20000 chunks the run's count of 13-point spaces equals
+the n = 13 certificate (checked from the raw chunk outputs, which are not included here). The engine changes for
+n = 14 were reviewed separately. The second rule was not run at n = 14, so the connected 14-point spaces rest on
+this one run.
+
 ## What is counted
 
 [OEIS A001200](https://oeis.org/A001200): linear spaces on n unlabeled points, that is, families of subsets of size
@@ -20,9 +29,9 @@ family and the single line through all n points both count. For n >= 3, a(n) = 1
 matroids on n elements ([A058731](https://oeis.org/A058731)).
 
 a(0..12) = 1, 1, 1, 2, 3, 5, 10, 24, 69, 384, 5250, 232929, 28872973 (OEIS, reproduced here), a(13) = 8764098353
-(new).
+and a(14) = 6410233820202 (new).
 
-The refined counts at n = 13 (connected, disconnected, by number of lines, line-size multisets) are in
+The refined counts at n = 13 and 14 (connected, disconnected, by number of lines, line-size multisets) are in
 [`results/`](results/).
 
 ## Build and run
@@ -53,7 +62,8 @@ Steiner triple systems STS(13), and the genbg counts for up to 10 lines. A small
    ([A400149](https://oeis.org/A400149)) with the OEIS.
 2. **Second rule.** `--rule alt` chooses the canonical deletion point differently, so it builds a different
    generation tree. The two recorded n = 13 runs agree in every number:
-   `python3 scripts/compare_runs.py certificate/chunks_n13.jsonl certificate/alt_rule_chunks_n13.jsonl`.
+   `python3 scripts/compare_runs.py certificate/chunks_n13.jsonl certificate/alt_rule_chunks_n13.jsonl`. The second
+   rule was not run at n = 14.
 3. **Certificate.** `python3 scripts/check_certificate.py --pieces 100 --chunks 5` checks the certificate's sums,
    then re-runs random pieces and chunks and compares every number.
 4. **genbg (optional, n <= 12).** `python3 scripts/genbg_crosscheck.py --nmin 3 --nmax 11` compares the counts by
@@ -74,9 +84,11 @@ about 700 lines of C++ with no external library.
 - `scripts/`: build, known-term check, runner, renderer, certificate check, run comparison, genbg cross-check.
 - `certificate/`: the n = 13 run per piece (`pieces_n13.tsv.gz`) and per chunk with histograms
   (`chunks_n13.jsonl`), the second rule's chunks, the run parameters and hashes (`run_parameters.json`, which also
-  records re-runs of versions 1.0 and 2 of this repository as published, both reproducing every number), and
-  `SHA256SUMS`.
-- `results/`: a(0..13), the n = 13 refined counts and histogram, the 729 line-size multisets at n = 13.
+  records re-runs of versions 1.0 and 2 of this repository as published, both reproducing every number, and the
+  a(14) run), the n = 14 run per piece (`pieces_n14.tsv.gz`) and per chunk (`chunks_n14.jsonl.gz`), and
+  `SHA256SUMS` (the hashes of version 2.0.0 are kept in `SHA256SUMS_v2.0.0`).
+- `results/`: a(0..14), the refined counts and histograms at n = 13 and 14, the 729 line-size multisets at n = 13
+  and the 1357 at n = 14.
 
 ## References
 
@@ -91,11 +103,13 @@ about 700 lines of C++ with no external library.
   application to Terao's freeness conjecture, SIAM J. Discrete Math. 35 (2021) 1201-1223,
   [doi:10.1137/19M1296744](https://doi.org/10.1137/19M1296744),
   [arXiv:1907.01073](https://arxiv.org/abs/1907.01073) (n = 13 left open).
+- M. Kim, Line-size types of finite linear spaces: an exhaustive computation up to fifteen points, preprint (2026),
+  [doi:10.5281/zenodo.24567131](https://doi.org/10.5281/zenodo.24567131) (1357 line-size types at n = 14).
 - OEIS: [A001200](https://oeis.org/A001200), [A058731](https://oeis.org/A058731),
   [A056642](https://oeis.org/A056642) (labeled), [A001548](https://oeis.org/A001548) (connected),
   [A001403](https://oeis.org/A001403), [A400149](https://oeis.org/A400149).
 
 ## License and citation
 
-MIT, see [LICENSE](LICENSE). Cite with [CITATION.cff](CITATION.cff): Matej Veselovac, A001200 a(13), version 2.0.0,
-2026-11-29.
+MIT, see [LICENSE](LICENSE). Cite with [CITATION.cff](CITATION.cff): Matej Veselovac, A001200 a(13) and a(14), version
+2.1.0, 2026-12-06.

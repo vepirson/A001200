@@ -15,11 +15,13 @@
   5250,
   232929,
   28872973,
-  8764098353
+  8764098353,
+  6410233820202
  ],
  "provenance": {
   "0..12": "published in OEIS A001200, reproduced by this engine",
-  "13": "this computation (two canonical-deletion rules, identical results)"
+  "13": "this computation (two canonical-deletion rules, identical results)",
+  "14": "this computation (one run of the default rule; checks: disconnected count = Euler transform prediction, (14_3) = A001403(14), no STS(14), line-size multisets = 1357 as in M. Kim's enumeration of line-size types, 2026)"
  },
  "n13": {
   "count": 8764098353,
@@ -57,6 +59,46 @@
    267,
    10,
    2
+  ]
+ },
+ "n14": {
+  "count": 6410233820202,
+  "connected": 6401469488443,
+  "disconnected": 8764331759,
+  "n3config": 21399,
+  "sts": 0,
+  "regular": 4236249,
+  "line_size_types": 1357,
+  "histogram_by_nontrivial_lines": [
+   1,
+   12,
+   55,
+   208,
+   925,
+   5746,
+   47808,
+   489661,
+   5392098,
+   55072687,
+   470536238,
+   3183791586,
+   16670650826,
+   67064536950,
+   207113376622,
+   491366062210,
+   895486603737,
+   1251257630790,
+   1334635987679,
+   1078649557143,
+   653265355563,
+   291908445405,
+   94212031638,
+   21322139187,
+   3240907743,
+   308674086,
+   16182815,
+   339996,
+   787
   ]
  }
 }
